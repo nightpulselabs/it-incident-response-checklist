@@ -1,0 +1,9 @@
+Role_or_Service,Name_or_Provider,Phone_24x7_OutOfBand,Alternative_Contact,Contract_or_Policy_ID,Notes
+Incident Commander / IT Lead,[NAME],[+41 / +49 ...],[Signal / Private Mail],Internal,Primary IR Lead
+Backup IT Admin,[NAME],[+41 / +49 ...],[Signal / Private Mail],Internal,Deputy IR Lead
+Managing Director / CEO,[NAME],[+41 / +49 ...],[Signal / Private Mail],Internal,Executive Approvals
+Cyber Insurance 24/7 Hotline,[INSURER NAME],[+41 / +49 ...],[Claims Email],[POLICY #],Call BEFORE hiring external DFIR
+External DFIR / MSP Partner,[PARTNER NAME],[+41 / +49 ...],[Portal URL],[CONTRACT #],Insurer-approved forensics
+Legal Counsel / DPO,[NAME / FIRM],[+41 / +49 ...],[Email],[REF #],NIS2 / GDPR / revDSG notifications
+Primary ISP / Firewall Support,[ISP / VENDOR],[+41 / +49 ...],[Support Portal],[CUSTOMER ID],Emergency IP/BGP/FW support
+National CERT (CH / DE / AT),BACS-NCSC / BSI / CERT.at,https://www.ncsc.admin.ch,https://www.bsi.bund.de,Public,24h mandatory reporting (ISG / NIS2)
